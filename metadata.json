@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Açaí La Barca - Delivery & Management",
+  "description": "A comprehensive React application for an açaí shop featuring a customer ordering system with Pix/WhatsApp integration and a password-protected admin dashboard for order tracking and inventory management.",
+  "requestFramePermissions": []
+}
